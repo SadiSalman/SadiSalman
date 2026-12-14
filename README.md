@@ -1,14 +1,18 @@
+<div align="center">
+
 # Hi, I'm Salman Sadi
 
 **Aspiring Data Analyst / Data Scientist**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/sadi-salman13/) [![Portfolio](https://img.shields.io/badge/Portfolio-8A2BE2?style=flat-square&logo=googlechrome&logoColor=white)](https://sadisalman.github.io/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:salmansadi1010@gmail.com)
 
+</div>
+
 ## About Me
 
 I like taking messy data and turning it into something people can act on. My hands-on work covers SQL data warehousing, ETL pipelines, statistical analysis, machine learning and NLP. I'm currently learning **Databricks** and looking for entry-level Data Analyst or Data Scientist roles.
 
-##  Education
+## Education
 
 B.Sc. in Computer Science and Engineering | American International University-Bangladesh (AIUB) | CGPA 3.96 / 4.00 | Expected 2027
 
@@ -71,15 +75,25 @@ A group project: an MVC web application for online quizzes and exams.
 
 ## GitHub Stats
 
-![SadiSalman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=SadiSalman&show_icons=true&hide_border=true&border_radius=0&bg_color=00000000&title_color=6e7781&icon_color=6e7781&text_color=6e7781&ring_color=6e7781&hide=contribs,issues)
+<div align="center">
+
+![SadiSalman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=SadiSalman&show_icons=true&hide_border=true&border_radius=0&bg_color=00000000&title_color=6e7781&icon_color=6e7781&text_color=6e7781&ring_color=6e7781&hide=stars,contribs,issues)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SadiSalman&layout=compact&hide_border=true&border_radius=0&bg_color=00000000&title_color=6e7781&text_color=6e7781&langs_count=6)
 
-##  Current Interests
+</div>
+
+## Current Interests
 
 - Building pipelines on Databricks
 - Data modeling and analytics engineering
 - Applying machine learning to real-world problems
 
+---
+
+<div align="center">
+
 *"All human wisdom is summed up in these two words,—Wait and hope"*
 
 ~ Alexandre Dumas
+
+</div>
