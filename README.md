@@ -39,6 +39,17 @@ A SQL Server warehouse that turns raw CRM and ERP CSV files into analysis-ready 
 
 `SQL Server` `T-SQL` `ETL` `Star Schema`
 
+### [Supply Chain Data Warehouse & Analytics](https://github.com/SadiSalman/supply-chain-dw)
+
+SQL Server data warehouse and Power BI specification transforming ~180K raw DataCo order line items into a governed analytical model.
+
+- Three-layer **Medallion architecture** (Bronze, Silver, Gold) with `TRY...CATCH` error handling and `audit.etl_log` logging
+- Idempotent T-SQL pipelines with PII protection (email hashing, dropping sensitive fields) and Silver row-level reconciliation
+- **Star schema** views (1 fact, 6 dimensions) with 17 Gold validation checks ensuring zero orphan keys
+- 3-page **Power BI** dashboard specification with 27 DAX measures tracking late deliveries, margin erosion, and order risk
+
+`SQL Server` `T-SQL` `Power BI` `DAX` `Python` `ETL` `Star Schema`
+
 ### [QuizForge: Online Quiz and Examination Platform](https://github.com/Tipto-Ghosh/WebtechProjectGroup-5)
 
 A group project: an MVC web application for online quizzes and exams.
